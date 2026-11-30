@@ -1,0 +1,11 @@
+@page
+@model palestra.Pages.Lezioni.IndexModel
+@{
+    ViewData["Title"] = "Lezioni";
+}
+
+<div class="list-header"><div><div class="eyebrow">Programmazione</div><h1>Lezioni</h1><p class="page-subtitle">Il calendario ricorrente delle lezioni.</p></div><a class="btn btn-primary" asp-page="Create">+ Nuova lezione</a></div>
+<div class="table-card">
+@if (Model.Lezioni.Count == 0) { <div class="empty-state">Non ci sono ancora lezioni. <a asp-page="Create">Pianifica la prima lezione</a>.</div> }
+else { <div class="table-responsive"><table class="data-table"><thead><tr><th>Corso</th><th>Giorno</th><th>Ora</th><th>Sala</th><th>Istruttore</th></tr></thead><tbody>@foreach (var lezione in Model.Lezioni) { <tr><td class="primary-cell">@lezione.Corso</td><td>@lezione.Giorno</td><td>@lezione.OraInizio.ToString(@"hh\:mm")</td><td>@lezione.Sala</td><td>@lezione.Istruttore</td></tr> }</tbody></table></div> }
+</div>

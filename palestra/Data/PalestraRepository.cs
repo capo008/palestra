@@ -39,6 +39,68 @@ public class PalestraRepository
         JOIN istruttore i  ON i.id_istruttore = l.id_istruttore
         ORDER BY l.giorno_settimana, l.ora_inizio, c.nome");
 
+    public Task<List<IscrittoListItem>> GetIscrittiListAsync() => QueryListAsync<IscrittoListItem>(@"
+        SELECT id_iscritto AS Id, nome AS Nome, cognome AS Cognome, email AS Email
+        FROM iscritto
+        ORDER BY cognome, nome");
+
+    public Task<List<CorsoListItem>> GetCorsiListAsync() => QueryListAsync<CorsoListItem>(@"
+        SELECT id_corso AS Id, nome AS Nome
+        FROM corso
+        ORDER BY nome");
+
+    public Task<List<SalaListItem>> GetSaleListAsync() => QueryListAsync<SalaListItem>(@"
+        SELECT id_sala AS Id, nome AS Nome, capienza AS Capienza
+        FROM sala
+        ORDER BY nome");
+
+    public Task<List<IstruttoreListItem>> GetIstruttoriListAsync() => QueryListAsync<IstruttoreListItem>(@"
+        SELECT id_istruttore AS Id, nome AS Nome, cognome AS Cognome
+        FROM istruttore
+        ORDER BY cognome, nome");
+
+    public Task<List<LezioneListItem>> GetLezioniListAsync() => QueryListAsync<LezioneListItem>(@"
+        SELECT l.id_lezione AS Id,
+               c.nome AS Corso,
+               s.nome AS Sala,
+               CONCAT(i.nome, ' ', i.cognome) AS Istruttore,
+               ELT(l.giorno_settimana, 'Lunedì', 'Martedì', 'Mercoledì', 'Giovedì', 'Venerdì', 'Sabato', 'Domenica') AS Giorno,
+               l.ora_inizio AS OraInizio
+        FROM lezione l
+        JOIN corso c ON c.id_corso = l.id_corso
+        JOIN sala s ON s.id_sala = l.id_sala
+        JOIN istruttore i ON i.id_istruttore = l.id_istruttore
+        ORDER BY l.giorno_settimana, l.ora_inizio, c.nome");
+
+    public Task<List<AbbonamentoListItem>> GetAbbonamentiListAsync() => QueryListAsync<AbbonamentoListItem>(@"
+        SELECT a.id_abbonamento AS Id,
+               CONCAT(i.nome, ' ', i.cognome) AS Iscritto,
+               a.tipo AS Tipo,
+               a.data_inizio AS DataInizio,
+               a.data_fine AS DataFine
+        FROM abbonamento a
+        JOIN iscritto i ON i.id_iscritto = a.id_iscritto
+        ORDER BY a.data_inizio DESC, i.cognome, i.nome");
+
+    public Task<List<PrenotazioneListItem>> GetPrenotazioniListAsync() => QueryListAsync<PrenotazioneListItem>(@"
+        SELECT p.id_prenotazione AS Id,
+               CONCAT(i.nome, ' ', i.cognome) AS Iscritto,
+               c.nome AS Corso,
+               p.data_lezione AS DataLezione,
+               p.stato AS Stato,
+               p.presente AS Presente
+        FROM prenotazione p
+        JOIN iscritto i ON i.id_iscritto = p.id_iscritto
+        JOIN lezione l ON l.id_lezione = p.id_lezione
+        JOIN corso c ON c.id_corso = l.id_corso
+        ORDER BY p.data_lezione DESC, p.id_prenotazione DESC");
+
+    private async Task<List<T>> QueryListAsync<T>(string sql)
+    {
+        await using var c = await _db.OpenAsync();
+        return (await c.QueryAsync<T>(sql)).ToList();
+    }
+
     private async Task<List<Opzione>> ListaAsync(string sql)
     {
         await using var c = await _db.OpenAsync();

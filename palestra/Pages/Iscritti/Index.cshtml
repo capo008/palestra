@@ -1,0 +1,30 @@
+@page
+@model palestra.Pages.Iscritti.IndexModel
+@{
+    ViewData["Title"] = "Iscritti";
+}
+
+<div class="list-header">
+    <div>
+        <div class="eyebrow">Anagrafica</div>
+        <h1>Iscritti</h1>
+        <p class="page-subtitle">Gestisci i soci registrati nella palestra.</p>
+    </div>
+    <a class="btn btn-primary" asp-page="Create">+ Nuovo iscritto</a>
+</div>
+
+<div class="table-card">
+    @if (Model.Iscritti.Count == 0)
+    {
+        <div class="empty-state">Non ci sono ancora iscritti. <a asp-page="Create">Aggiungi il primo iscritto</a>.</div>
+    }
+    else
+    {
+        <div class="table-responsive"><table class="data-table"><thead><tr><th>Nome e cognome</th><th>Email</th></tr></thead><tbody>
+        @foreach (var iscritto in Model.Iscritti)
+        {
+            <tr><td class="primary-cell">@iscritto.Nome @iscritto.Cognome</td><td>@iscritto.Email</td></tr>
+        }
+        </tbody></table></div>
+    }
+</div>

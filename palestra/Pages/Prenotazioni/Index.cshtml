@@ -1,0 +1,11 @@
+@page
+@model palestra.Pages.Prenotazioni.IndexModel
+@{
+    ViewData["Title"] = "Prenotazioni";
+}
+
+<div class="list-header"><div><div class="eyebrow">Reception</div><h1>Prenotazioni</h1><p class="page-subtitle">Controlla le prenotazioni delle lezioni.</p></div><a class="btn btn-primary" asp-page="Create">+ Nuova prenotazione</a></div>
+<div class="table-card">
+@if (Model.Prenotazioni.Count == 0) { <div class="empty-state">Non ci sono ancora prenotazioni. <a asp-page="Create">Registra la prima prenotazione</a>.</div> }
+else { <div class="table-responsive"><table class="data-table"><thead><tr><th>Iscritto</th><th>Corso</th><th>Data lezione</th><th>Stato</th><th>Presente</th></tr></thead><tbody>@foreach (var prenotazione in Model.Prenotazioni) { <tr><td class="primary-cell">@prenotazione.Iscritto</td><td>@prenotazione.Corso</td><td>@prenotazione.DataLezione.ToString("dd/MM/yyyy")</td><td><span class="status-pill @(prenotazione.Stato == "attiva" ? "status-ok" : "status-muted")">@prenotazione.Stato</span></td><td>@(prenotazione.Presente is null ? "—" : prenotazione.Presente.Value ? "Sì" : "No")</td></tr> }</tbody></table></div> }
+</div>

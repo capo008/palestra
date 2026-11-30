@@ -1,0 +1,11 @@
+@page
+@model palestra.Pages.Corsi.IndexModel
+@{
+    ViewData["Title"] = "Corsi";
+}
+
+<div class="list-header"><div><div class="eyebrow">Programmazione</div><h1>Corsi</h1><p class="page-subtitle">L'elenco delle attività disponibili.</p></div><a class="btn btn-primary" asp-page="Create">+ Nuovo corso</a></div>
+<div class="table-card">
+@if (Model.Corsi.Count == 0) { <div class="empty-state">Non ci sono ancora corsi. <a asp-page="Create">Crea il primo corso</a>.</div> }
+else { <div class="table-responsive"><table class="data-table"><thead><tr><th>Nome corso</th></tr></thead><tbody>@foreach (var corso in Model.Corsi) { <tr><td class="primary-cell">@corso.Nome</td></tr> }</tbody></table></div> }
+</div>

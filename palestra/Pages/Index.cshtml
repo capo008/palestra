@@ -5,33 +5,39 @@
 }
 
 <section class="hero">
-    <h1>Gestione palestra</h1>
-    <p>Iscritti, abbonamenti, corsi e prenotazioni in un unico posto. Scegli cosa vuoi registrare.</p>
+    <div>
+        <div class="hero-kicker">PANNELLO DI CONTROLLO</div>
+        <h1>Gestione palestra</h1>
+        <p>Organizza le attività quotidiane, registra i tuoi dati e tieni sotto controllo ogni area della palestra.</p>
+    </div>
 </section>
 
-<div class="section-title">Reception</div>
+<div class="section-title">Attività rapide · Reception</div>
 <div class="row g-3">
     <div class="col-md-6 col-lg-4">
         <a class="tile" asp-page="/Prenotazioni/Create">
             <span class="tile-icon">📅</span>
             <span><span class="tile-title d-block">Nuova prenotazione</span><span class="tile-text">Prenota un posto in una lezione</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
         </a>
     </div>
     <div class="col-md-6 col-lg-4">
         <a class="tile" asp-page="/Iscritti/Create">
             <span class="tile-icon">🧑</span>
             <span><span class="tile-title d-block">Nuovo iscritto</span><span class="tile-text">Registra un nuovo socio</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
         </a>
     </div>
     <div class="col-md-6 col-lg-4">
         <a class="tile" asp-page="/Abbonamenti/Create">
             <span class="tile-icon">🎟️</span>
             <span><span class="tile-title d-block">Nuovo abbonamento</span><span class="tile-text">Mensile, trimestrale o annuale</span></span>
+            <span class="tile-arrow" aria-hidden="true">→</span>
         </a>
     </div>
 </div>
 
-<div class="section-title">Programmazione</div>
+<div class="section-title">Gestione struttura · Programmazione</div>
 <div class="row g-3">
     <div class="col-md-6 col-lg-3">
         <a class="tile" asp-page="/Corsi/Create">

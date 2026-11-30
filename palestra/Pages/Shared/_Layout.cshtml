@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - palestra</title>
+    <title>@ViewData["Title"] - Palestra</title>
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/palestra.styles.css" asp-append-version="true" />
@@ -22,22 +22,39 @@
                         aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-                <div class="navbar-collapse collapse">
+                <div class="navbar-collapse collapse" id="navbarSupportedContent">
                     <ul class="navbar-nav flex-grow-1">
                         <li class="nav-item">
-                            <a class="nav-link" asp-area="" asp-page="/Index">Home</a>
+                            <a class="nav-link" asp-area="" asp-page="/Index">Panoramica</a>
                         </li>
                         <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Inserisci</a>
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Consulta</a>
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" asp-page="/Prenotazioni/Create">Prenotazione</a></li>
-                                <li><a class="dropdown-item" asp-page="/Iscritti/Create">Iscritto</a></li>
-                                <li><a class="dropdown-item" asp-page="/Abbonamenti/Create">Abbonamento</a></li>
+                                <li><h6 class="dropdown-header">Reception</h6></li>
+                                <li><a class="dropdown-item" asp-page="/Prenotazioni/Index">Prenotazioni</a></li>
+                                <li><a class="dropdown-item" asp-page="/Iscritti/Index">Iscritti</a></li>
+                                <li><a class="dropdown-item" asp-page="/Abbonamenti/Index">Abbonamenti</a></li>
                                 <li><hr class="dropdown-divider" /></li>
-                                <li><a class="dropdown-item" asp-page="/Corsi/Create">Corso</a></li>
-                                <li><a class="dropdown-item" asp-page="/Sale/Create">Sala</a></li>
-                                <li><a class="dropdown-item" asp-page="/Istruttori/Create">Istruttore</a></li>
-                                <li><a class="dropdown-item" asp-page="/Lezioni/Create">Lezione</a></li>
+                                <li><h6 class="dropdown-header">Programmazione</h6></li>
+                                <li><a class="dropdown-item" asp-page="/Corsi/Index">Corsi</a></li>
+                                <li><a class="dropdown-item" asp-page="/Lezioni/Index">Lezioni</a></li>
+                                <li><a class="dropdown-item" asp-page="/Sale/Index">Sale</a></li>
+                                <li><a class="dropdown-item" asp-page="/Istruttori/Index">Istruttori</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Nuovo inserimento</a>
+                            <ul class="dropdown-menu">
+                                <li><h6 class="dropdown-header">Reception</h6></li>
+                                <li><a class="dropdown-item" asp-page="/Prenotazioni/Create">Nuova prenotazione</a></li>
+                                <li><a class="dropdown-item" asp-page="/Iscritti/Create">Nuovo iscritto</a></li>
+                                <li><a class="dropdown-item" asp-page="/Abbonamenti/Create">Nuovo abbonamento</a></li>
+                                <li><hr class="dropdown-divider" /></li>
+                                <li><h6 class="dropdown-header">Programmazione</h6></li>
+                                <li><a class="dropdown-item" asp-page="/Corsi/Create">Nuovo corso</a></li>
+                                <li><a class="dropdown-item" asp-page="/Sale/Create">Nuova sala</a></li>
+                                <li><a class="dropdown-item" asp-page="/Istruttori/Create">Nuovo istruttore</a></li>
+                                <li><a class="dropdown-item" asp-page="/Lezioni/Create">Nuova lezione</a></li>
                             </ul>
                         </li>
                     </ul>

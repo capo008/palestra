@@ -1,0 +1,11 @@
+@page
+@model palestra.Pages.Abbonamenti.IndexModel
+@{
+    ViewData["Title"] = "Abbonamenti";
+}
+
+<div class="list-header"><div><div class="eyebrow">Reception</div><h1>Abbonamenti</h1><p class="page-subtitle">Periodi di validità degli abbonamenti attivi e passati.</p></div><a class="btn btn-primary" asp-page="Create">+ Nuovo abbonamento</a></div>
+<div class="table-card">
+@if (Model.Abbonamenti.Count == 0) { <div class="empty-state">Non ci sono ancora abbonamenti. <a asp-page="Create">Registra il primo abbonamento</a>.</div> }
+else { <div class="table-responsive"><table class="data-table"><thead><tr><th>Iscritto</th><th>Tipo</th><th>Inizio</th><th>Fine</th></tr></thead><tbody>@foreach (var abbonamento in Model.Abbonamenti) { <tr><td class="primary-cell">@abbonamento.Iscritto</td><td><span class="status-pill">@abbonamento.Tipo</span></td><td>@abbonamento.DataInizio.ToString("dd/MM/yyyy")</td><td>@abbonamento.DataFine.ToString("dd/MM/yyyy")</td></tr> }</tbody></table></div> }
+</div>

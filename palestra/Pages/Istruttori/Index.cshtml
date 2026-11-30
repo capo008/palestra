@@ -1,0 +1,11 @@
+@page
+@model palestra.Pages.Istruttori.IndexModel
+@{
+    ViewData["Title"] = "Istruttori";
+}
+
+<div class="list-header"><div><div class="eyebrow">Staff</div><h1>Istruttori</h1><p class="page-subtitle">Gli istruttori che guidano le lezioni.</p></div><a class="btn btn-primary" asp-page="Create">+ Nuovo istruttore</a></div>
+<div class="table-card">
+@if (Model.Istruttori.Count == 0) { <div class="empty-state">Non ci sono ancora istruttori. <a asp-page="Create">Aggiungi il primo istruttore</a>.</div> }
+else { <div class="table-responsive"><table class="data-table"><thead><tr><th>Nome e cognome</th></tr></thead><tbody>@foreach (var istruttore in Model.Istruttori) { <tr><td class="primary-cell">@istruttore.Nome @istruttore.Cognome</td></tr> }</tbody></table></div> }
+</div>
