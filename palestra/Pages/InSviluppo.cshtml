@@ -1,0 +1,15 @@
+@page "{slug?}"
+@model palestra.Pages.InSviluppoModel
+@{
+    ViewData["Title"] = Model.Corrente.Titolo;
+}
+
+<section class="dev-page">
+    <div class="dev-badge"><span class="dev-dot"></span>In sviluppo</div>
+    <div class="dev-icon" aria-hidden="true">@Model.Corrente.Icona</div>
+    <h1>@Model.Corrente.Titolo</h1>
+    <p class="dev-text">@Model.Corrente.Descrizione</p>
+    <p class="dev-note">Questa pagina è un segnaposto: la funzionalità sarà disponibile prossimamente.</p>
+    <div class="dev-progress" role="img" aria-label="Lavori in corso"><span></span></div>
+    <a class="btn btn-primary" asp-page="/Index">← Torna alla panoramica</a>
+</section>

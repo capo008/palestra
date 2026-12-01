@@ -1,108 +1,109 @@
 is_global = true
 build_property.TargetFramework = net8.0
-build_property.TargetFrameworkIdentifier = .NETCoreApp
-build_property.TargetFrameworkVersion = v8.0
 build_property.TargetPlatformMinVersion = 
 build_property.UsingMicrosoftNETSdkWeb = true
 build_property.ProjectTypeGuids = 
 build_property.InvariantGlobalization = 
 build_property.PlatformNeutralAssembly = 
 build_property.EnforceExtendedAnalyzerRules = 
-build_property.EntryPointFilePath = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = palestra
 build_property.RootNamespace = palestra
-build_property.ProjectDir = C:\Users\mattia\Documents\GitHub\palestra\palestra\
+build_property.ProjectDir = C:\Users\buizza.22195\Downloads\palestra-develop-aggiornato\palestra-develop\palestra\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\mattia\Documents\GitHub\palestra\palestra
+build_property.MSBuildProjectDirectory = C:\Users\buizza.22195\Downloads\palestra-develop-aggiornato\palestra-develop\palestra
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Abbonamenti/Create.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Abbonamenti/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWJib25hbWVudGlcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Abbonamenti/Index.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Abbonamenti/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWJib25hbWVudGlcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Corsi/Create.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Corsi/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29yc2lcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Corsi/Index.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Corsi/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29yc2lcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Error.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Index.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Iscritti/Create.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/InSviluppo.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5TdmlsdXBwby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Iscritti/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSXNjcml0dGlcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Iscritti/Index.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Iscritti/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSXNjcml0dGlcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Istruttori/Create.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Istruttori/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSXN0cnV0dG9yaVxDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Istruttori/Index.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Istruttori/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSXN0cnV0dG9yaVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Lezioni/Create.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Lezioni/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGV6aW9uaVxDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Lezioni/Index.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Lezioni/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGV6aW9uaVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Prenotazioni/Create.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Prenotazioni/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJlbm90YXppb25pXENyZWF0ZS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Prenotazioni/Index.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Prenotazioni/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJlbm90YXppb25pXEluZGV4LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Privacy.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Sale/Create.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Sale/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2FsZVxDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Sale/Index.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Sale/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2FsZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/_ViewImports.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/_ViewStart.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/mattia/Documents/GitHub/palestra/palestra/Pages/Shared/_Layout.cshtml]
+[C:/Users/buizza.22195/Downloads/palestra-develop-aggiornato/palestra-develop/palestra/Pages/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-gx0ofz13kl

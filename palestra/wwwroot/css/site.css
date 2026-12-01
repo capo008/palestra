@@ -151,3 +151,20 @@ main form::before { content: "Dati richiesti"; display: block; margin-bottom: 1.
   .col-lg-3 { flex: 0 0 auto; width: 25%; }
   .col-lg-4 { flex: 0 0 auto; width: 33.333333%; }
 }
+
+/* Funzionalità in sviluppo */
+.tile-dev { position: relative; background: repeating-linear-gradient(135deg, #fff 0 12px, #fbfcfe 12px 24px); border-style: dashed; }
+.tile-dev .tile-icon { filter: grayscale(.4); }
+.dev-tag { position: absolute; top: .7rem; right: .8rem; padding: .18rem .5rem; color: #8d5c14; background: #fff4d8; border-radius: 999px; font-size: .62rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.dev-page { max-width: 560px; margin: 2rem auto; padding: 3rem 2.2rem; text-align: center; background: var(--surface); border: 1px dashed #d4dbe6; border-radius: 18px; box-shadow: var(--shadow-md); }
+.dev-badge { display: inline-flex; align-items: center; gap: .5rem; padding: .3rem .8rem; color: #8d5c14; background: #fff4d8; border-radius: 999px; font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.dev-dot { width: 8px; height: 8px; border-radius: 50%; background: #e0a42a; animation: dev-pulse 1.4s ease-in-out infinite; }
+@keyframes dev-pulse { 50% { opacity: .3; transform: scale(.8); } }
+.dev-icon { display: grid; place-items: center; width: 84px; height: 84px; margin: 1.6rem auto 1rem; border-radius: 22px; background: var(--brand-wash); font-size: 2.6rem; }
+.dev-page h1 { display: block; min-height: 0; margin: 0 0 .5rem !important; font-size: 1.8rem; }
+.dev-page h1::before { display: none; }
+.dev-text { margin: 0 0 .4rem; color: var(--ink); font-size: 1rem; }
+.dev-note { margin: 0 0 1.6rem; color: var(--muted); font-size: .85rem; }
+.dev-progress { height: 8px; max-width: 280px; margin: 0 auto 1.8rem; overflow: hidden; background: #eef1f5; border-radius: 999px; }
+.dev-progress span { display: block; width: 35%; height: 100%; border-radius: 999px; background: repeating-linear-gradient(135deg, var(--brand) 0 10px, #f08a68 10px 20px); animation: dev-slide 2.2s ease-in-out infinite alternate; }
+@keyframes dev-slide { to { transform: translateX(185%); } }
