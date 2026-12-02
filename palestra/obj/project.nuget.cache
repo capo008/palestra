@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "dgSpecHash": "3LlbkuSswhU=",
+  "dgSpecHash": "o4gf9eB6BFo=",
   "success": true,
-  "projectFilePath": "C:\\Users\\buizza.22195\\Downloads\\palestra-develop-aggiornato\\palestra-develop\\palestra\\palestra.csproj",
+  "projectFilePath": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\palestra.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\buizza.22195\\.nuget\\packages\\dapper\\2.1.35\\dapper.2.1.35.nupkg.sha512",
-    "C:\\Users\\buizza.22195\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
-    "C:\\Users\\buizza.22195\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",
-    "C:\\Users\\buizza.22195\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512",
-    "C:\\Users\\buizza.22195\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512",
-    "C:\\Users\\buizza.22195\\.nuget\\packages\\system.diagnostics.diagnosticsource\\10.0.15\\system.diagnostics.diagnosticsource.10.0.15.nupkg.sha512"
+    "C:\\Users\\capoferri.22061\\.nuget\\packages\\dapper\\2.1.35\\dapper.2.1.35.nupkg.sha512",
+    "C:\\Users\\capoferri.22061\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\capoferri.22061\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\capoferri.22061\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512",
+    "C:\\Users\\capoferri.22061\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512",
+    "C:\\Users\\capoferri.22061\\.nuget\\packages\\system.diagnostics.diagnosticsource\\10.0.15\\system.diagnostics.diagnosticsource.10.0.15.nupkg.sha512"
   ],
   "logs": []
 }

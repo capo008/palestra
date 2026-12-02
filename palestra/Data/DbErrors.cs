@@ -18,6 +18,8 @@ public static class DbErrors
     {
         switch (ex.Number)
         {
+            case 1644: // SIGNAL dei trigger: il MESSAGE_TEXT è già scritto per l'utente
+                return ex.Message;
             case 1062: // duplicate entry (UNIQUE / PK)
                 foreach (var (chiave, messaggio) in duplicati)
                     if (ex.Message.Contains(chiave, StringComparison.OrdinalIgnoreCase))
@@ -33,6 +35,11 @@ public static class DbErrors
             case 1264: // valore fuori range
             case 1406: // valore troppo lungo
                 return "Uno dei valori inseriti è fuori dai limiti consentiti.";
+            case 1305: // routine inesistente
+                return "Una procedura richiesta non è installata sul database.";
+            case 1370: // EXECUTE negato
+            case 1044:
+                return "L'utente del database non ha i permessi necessari.";
             default:
                 return "Errore del database: l'operazione non è stata eseguita. Riprova o contatta l'amministratore.";
         }

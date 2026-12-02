@@ -1,9 +1,29 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\buizza.22195\\Downloads\\palestra-develop-aggiornato\\palestra-develop\\palestra\\",
+  "WorkspaceRootPath": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{685290D0-A8E7-4D34-A909-65B4D05921F7}|palestra.csproj|c:\\users\\buizza.22195\\downloads\\palestra-develop-aggiornato\\palestra-develop\\palestra\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{685290D0-A8E7-4D34-A909-65B4D05921F7}|palestra.csproj|c:\\users\\capoferri.22061\\desktop\\palestra-develop\\palestra\\data\\dberrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685290D0-A8E7-4D34-A909-65B4D05921F7}|palestra.csproj|solutionrelative:data\\dberrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685290D0-A8E7-4D34-A909-65B4D05921F7}|palestra.csproj|c:\\users\\capoferri.22061\\desktop\\palestra-develop\\palestra\\pages\\prenotazioni\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685290D0-A8E7-4D34-A909-65B4D05921F7}|palestra.csproj|solutionrelative:pages\\prenotazioni\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685290D0-A8E7-4D34-A909-65B4D05921F7}|palestra.csproj|c:\\users\\capoferri.22061\\desktop\\palestra-develop\\palestra\\pages\\prenotazioni\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{685290D0-A8E7-4D34-A909-65B4D05921F7}|palestra.csproj|solutionrelative:pages\\prenotazioni\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685290D0-A8E7-4D34-A909-65B4D05921F7}|palestra.csproj|c:\\users\\capoferri.22061\\desktop\\palestra-develop\\palestra\\data\\palestrarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{685290D0-A8E7-4D34-A909-65B4D05921F7}|palestra.csproj|solutionrelative:data\\palestrarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685290D0-A8E7-4D34-A909-65B4D05921F7}|palestra.csproj|c:\\users\\capoferri.22061\\desktop\\palestra-develop\\palestra\\palestra.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{685290D0-A8E7-4D34-A909-65B4D05921F7}|palestra.csproj|solutionrelative:palestra.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{685290D0-A8E7-4D34-A909-65B4D05921F7}|palestra.csproj|c:\\users\\capoferri.22061\\desktop\\palestra-develop\\palestra\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{685290D0-A8E7-4D34-A909-65B4D05921F7}|palestra.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
@@ -19,15 +39,76 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "DbErrors.cs",
+              "DocumentMoniker": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\Data\\DbErrors.cs",
+              "RelativeDocumentMoniker": "Data\\DbErrors.cs",
+              "ToolTip": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\Data\\DbErrors.cs*",
+              "RelativeToolTip": "Data\\DbErrors.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA2wC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:51:57.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\Pages\\Prenotazioni\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Prenotazioni\\Create.cshtml",
+              "ToolTip": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\Pages\\Prenotazioni\\Create.cshtml",
+              "RelativeToolTip": "Pages\\Prenotazioni\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:51:34.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\Pages\\Prenotazioni\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Prenotazioni\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\Pages\\Prenotazioni\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\Prenotazioni\\Create.cshtml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA2wC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:50:12.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PalestraRepository.cs",
+              "DocumentMoniker": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\Data\\PalestraRepository.cs",
+              "RelativeDocumentMoniker": "Data\\PalestraRepository.cs",
+              "ToolTip": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\Data\\PalestraRepository.cs",
+              "RelativeToolTip": "Data\\PalestraRepository.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAcwNoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:49:28.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "palestra",
+              "DocumentMoniker": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\palestra.csproj",
+              "RelativeDocumentMoniker": "palestra.csproj",
+              "ToolTip": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\palestra.csproj",
+              "RelativeToolTip": "palestra.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-02T12:49:24.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\buizza.22195\\Downloads\\palestra-develop-aggiornato\\palestra-develop\\palestra\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\buizza.22195\\Downloads\\palestra-develop-aggiornato\\palestra-develop\\palestra\\appsettings.json",
+              "ToolTip": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\appsettings.json",
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-19T11:39:05.106Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-19T11:39:05.106Z"
             }
           ]
         }

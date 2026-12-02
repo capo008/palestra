@@ -34,20 +34,14 @@ public class CreateModel : PalestraPageModel
         await CaricaAsync();
         if (!ModelState.IsValid) return Page();
 
-        EsitoPrenotazione? esito = null;
-        if (!await TryAsync(async () =>
-                esito = await _repo.PrenotaAsync(Input.IdIscritto!.Value, Input.IdLezione!.Value, Input.DataLezione!.Value)))
+        // I controlli (abbonamento, posti, giorno, orario) li fa il trigger del database:
+        // se la prenotazione non è valida, il suo messaggio arriva qui come MySqlException 1644.
+        if (!await TryAsync(() => _repo.PrenotaAsync(
+                Input.IdIscritto!.Value, Input.IdLezione!.Value, Input.DataLezione!.Value),
+                ("id_iscritto", "L'iscritto ha già una prenotazione attiva per questa lezione.")))
             return Page();
 
-        // La stored procedure non solleva errore per i casi "normali" (abbonamento scaduto,
-        // lezione piena...): li comunica con un esito, che mostriamo all'utente.
-        if (!esito!.Ok)
-        {
-            ModelState.AddModelError(string.Empty, esito.Messaggio);
-            return Page();
-        }
-
-        TempData["Ok"] = esito.Messaggio;
+        TempData["Ok"] = "Prenotazione confermata.";
         return RedirectToPage();
     }
 }

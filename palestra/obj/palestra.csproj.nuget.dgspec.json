@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\buizza.22195\\Downloads\\palestra-develop-aggiornato\\palestra-develop\\palestra\\palestra.csproj": {}
+    "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\palestra.csproj": {}
   },
   "projects": {
-    "C:\\Users\\buizza.22195\\Downloads\\palestra-develop-aggiornato\\palestra-develop\\palestra\\palestra.csproj": {
+    "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\palestra.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\buizza.22195\\Downloads\\palestra-develop-aggiornato\\palestra-develop\\palestra\\palestra.csproj",
+        "projectUniqueName": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\palestra.csproj",
         "projectName": "palestra",
-        "projectPath": "C:\\Users\\buizza.22195\\Downloads\\palestra-develop-aggiornato\\palestra-develop\\palestra\\palestra.csproj",
-        "packagesPath": "C:\\Users\\buizza.22195\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\buizza.22195\\Downloads\\palestra-develop-aggiornato\\palestra-develop\\palestra\\obj\\",
+        "projectPath": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\palestra.csproj",
+        "packagesPath": "C:\\Users\\capoferri.22061\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\capoferri.22061\\Desktop\\palestra-develop\\palestra\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\buizza.22195\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\capoferri.22061\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

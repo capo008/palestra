@@ -207,22 +207,12 @@ public class PalestraRepository
     // Prenotazione: tutta la logica (abbonamento valido, posti, duplicati,
     // data/giorno coerenti) è nella stored procedure sp_prenota.
     // ------------------------------------------------------------------
-    public async Task<EsitoPrenotazione> PrenotaAsync(int idIscritto, int idLezione, DateTime dataLezione)
+    public async Task<int> PrenotaAsync(int idIscritto, int idLezione, DateTime dataLezione)
     {
-        var p = new DynamicParameters();
-        p.Add("p_id_iscritto", idIscritto, DbType.Int32);
-        p.Add("p_id_lezione", idLezione, DbType.Int32);
-        p.Add("p_data_lezione", dataLezione.Date, DbType.Date);
-        p.Add("p_esito", dbType: DbType.String, direction: ParameterDirection.Output, size: 30);
-        p.Add("p_messaggio", dbType: DbType.String, direction: ParameterDirection.Output, size: 200);
-        p.Add("p_id_prenotazione", dbType: DbType.Int32, direction: ParameterDirection.Output);
-
         await using var c = await _db.OpenAsync();
-        await c.ExecuteAsync("sp_prenota", p, commandType: CommandType.StoredProcedure);
-
-        return new EsitoPrenotazione(
-            p.Get<string>("p_esito"),
-            p.Get<string>("p_messaggio"),
-            p.Get<int?>("p_id_prenotazione"));
+        return await c.ExecuteScalarAsync<int>(
+            "INSERT INTO prenotazione (id_iscritto, id_lezione, data_lezione) " +
+            "VALUES (@idIscritto, @idLezione, @data); " + LastId,
+            new { idIscritto, idLezione, data = dataLezione.Date });
     }
 }
