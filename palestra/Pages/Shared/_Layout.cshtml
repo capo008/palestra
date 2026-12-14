@@ -83,6 +83,13 @@
                     <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Chiudi"></button>
                 </div>
             }
+            @if (TempData["Errore"] is string erroreMessage)
+            {
+                <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                    @erroreMessage
+                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Chiudi"></button>
+                </div>
+            }
             @RenderBody()
         </main>
     </div>
@@ -96,6 +103,14 @@
     <script src="~/lib/jquery/dist/jquery.min.js"></script>
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>
+
+    <script>
+        // Conferma prima di inviare i form con data-confirm (pulsanti Elimina)
+        document.addEventListener('submit', function (e) {
+            var msg = e.target.dataset ? e.target.dataset.confirm : null;
+            if (msg && !confirm(msg)) e.preventDefault();
+        });
+    </script>
 
     @await RenderSectionAsync("Scripts", required: false)
 </body>

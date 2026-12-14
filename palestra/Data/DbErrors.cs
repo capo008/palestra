@@ -12,7 +12,8 @@ public static class DbErrors
 {
     /// <summary>
     /// Traduce un errore MariaDB/MySQL in un messaggio comprensibile.
-    /// <paramref name="duplicati"/>: coppie (frammento del nome dell'indice UNIQUE, messaggio).
+    /// <paramref name="duplicati"/>: coppie (frammento del nome dell'indice UNIQUE o della FK, messaggio):
+    /// usate sia per gli errori 1062 (duplicato) sia per i 1451 (eliminazione bloccata da una FK RESTRICT).
     /// </summary>
     public static string Translate(MySqlException ex, params (string Chiave, string Messaggio)[] duplicati)
     {
@@ -25,6 +26,11 @@ public static class DbErrors
                     if (ex.Message.Contains(chiave, StringComparison.OrdinalIgnoreCase))
                         return messaggio;
                 return "Esiste già un record con gli stessi dati.";
+            case 1451: // FK RESTRICT: ci sono righe figlie collegate
+                foreach (var (chiave, messaggio) in duplicati)
+                    if (ex.Message.Contains(chiave, StringComparison.OrdinalIgnoreCase))
+                        return messaggio;
+                return "Impossibile eliminare: ci sono dati collegati. Elimina prima quelli.";
             case 1452: // FK: riga padre inesistente
                 return "Uno dei riferimenti selezionati non esiste più (iscritto, corso, sala, istruttore o lezione).";
             case 3819: // CHECK violato (MySQL)

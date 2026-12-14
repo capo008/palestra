@@ -20,10 +20,10 @@
     }
     else
     {
-        <div class="table-responsive"><table class="data-table"><thead><tr><th>Nome e cognome</th><th>Email</th></tr></thead><tbody>
+        <div class="table-responsive"><table class="data-table"><thead><tr><th>Nome e cognome</th><th>Email</th><th></th></tr></thead><tbody>
         @foreach (var iscritto in Model.Iscritti)
         {
-            <tr><td class="primary-cell">@iscritto.Nome @iscritto.Cognome</td><td>@iscritto.Email</td></tr>
+            <tr><td class="primary-cell">@iscritto.Nome @iscritto.Cognome</td><td>@iscritto.Email</td><td class="actions-cell"><form method="post" asp-page-handler="Delete" asp-route-id="@iscritto.Id" data-confirm="Eliminare questo iscritto? Verranno eliminati anche i suoi abbonamenti e le sue prenotazioni."><button type="submit" class="btn-delete">Elimina</button></form></td></tr>
         }
         </tbody></table></div>
     }

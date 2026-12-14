@@ -7,5 +7,5 @@
 <div class="list-header"><div><div class="eyebrow">Struttura</div><h1>Sale</h1><p class="page-subtitle">Spazi disponibili e relativa capienza.</p></div><a class="btn btn-primary" asp-page="Create">+ Nuova sala</a></div>
 <div class="table-card">
 @if (Model.Sale.Count == 0) { <div class="empty-state">Non ci sono ancora sale. <a asp-page="Create">Aggiungi la prima sala</a>.</div> }
-else { <div class="table-responsive"><table class="data-table"><thead><tr><th>Nome sala</th><th>Capienza</th></tr></thead><tbody>@foreach (var sala in Model.Sale) { <tr><td class="primary-cell">@sala.Nome</td><td>@sala.Capienza posti</td></tr> }</tbody></table></div> }
+else { <div class="table-responsive"><table class="data-table"><thead><tr><th>Nome sala</th><th>Capienza</th><th></th></tr></thead><tbody>@foreach (var sala in Model.Sale) { <tr><td class="primary-cell">@sala.Nome</td><td>@sala.Capienza posti</td><td class="actions-cell"><form method="post" asp-page-handler="Delete" asp-route-id="@sala.Id" data-confirm="Eliminare questa sala?"><button type="submit" class="btn-delete">Elimina</button></form></td></tr> }</tbody></table></div> }
 </div>

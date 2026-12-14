@@ -215,4 +215,31 @@ public class PalestraRepository
             "VALUES (@idIscritto, @idLezione, @data); " + LastId,
             new { idIscritto, idLezione, data = dataLezione.Date });
     }
+
+    // ------------------------------------------------------------------
+    // Eliminazioni: le regole sono nel database.
+    //  - iscritto      -> CASCADE su abbonamenti e prenotazioni
+    //  - lezione       -> CASCADE sulle prenotazioni; il trigger trg_lezione_bd
+    //                     blocca se ci sono prenotazioni attive future
+    //  - abbonamento   -> il trigger trg_abbonamento_bd blocca se copre
+    //                     prenotazioni attive future
+    //  - corso/sala/istruttore -> FK RESTRICT: bloccate se hanno lezioni
+    //  - prenotazione  -> eliminazione semplice
+    // I nomi di tabella e colonna sono costanti del codice, mai input utente.
+    // ------------------------------------------------------------------
+    public Task EliminaIscrittoAsync(int id) => EliminaAsync("iscritto", "id_iscritto", id, "L'iscritto");
+    public Task EliminaCorsoAsync(int id) => EliminaAsync("corso", "id_corso", id, "Il corso");
+    public Task EliminaSalaAsync(int id) => EliminaAsync("sala", "id_sala", id, "La sala");
+    public Task EliminaIstruttoreAsync(int id) => EliminaAsync("istruttore", "id_istruttore", id, "L'istruttore");
+    public Task EliminaLezioneAsync(int id) => EliminaAsync("lezione", "id_lezione", id, "La lezione");
+    public Task EliminaAbbonamentoAsync(int id) => EliminaAsync("abbonamento", "id_abbonamento", id, "L'abbonamento");
+    public Task EliminaPrenotazioneAsync(int id) => EliminaAsync("prenotazione", "id_prenotazione", id, "La prenotazione");
+
+    private async Task EliminaAsync(string tabella, string colonna, int id, string soggetto)
+    {
+        await using var c = await _db.OpenAsync();
+        var eliminate = await c.ExecuteAsync($"DELETE FROM {tabella} WHERE {colonna} = @id", new { id });
+        if (eliminate == 0)
+            throw new RegolaDiBusinessException($"{soggetto} non esiste più: forse è già stato eliminato.");
+    }
 }

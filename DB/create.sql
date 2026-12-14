@@ -87,9 +87,11 @@ CREATE TABLE prenotazione (
         FOREIGN KEY (id_iscritto) REFERENCES iscritto (id_iscritto)
         ON UPDATE CASCADE ON DELETE CASCADE,
 
+    -- eliminando una lezione si eliminano in cascata le sue prenotazioni
+    -- (il trigger trg_lezione_bd blocca la delete se ci sono prenotazioni attive future)
     CONSTRAINT fk_prenotazione_lezione
         FOREIGN KEY (id_lezione) REFERENCES lezione (id_lezione)
-        ON UPDATE CASCADE ON DELETE RESTRICT,
+        ON UPDATE CASCADE ON DELETE CASCADE,
 
     CHECK (
         (stato = 'annullata' AND data_disdetta IS NOT NULL)
@@ -140,6 +142,27 @@ BEGIN
                  AND data_fine   >= NEW.data_inizio) THEN
         SIGNAL SQLSTATE '45000'
             SET MESSAGE_TEXT = 'Esiste già un abbonamento che si sovrappone a questo periodo';
+    END IF;
+END$$
+
+
+-- ---------- ABBONAMENTO: non si elimina se copre prenotazioni attive future ----------
+CREATE TRIGGER trg_abbonamento_bd
+BEFORE DELETE ON abbonamento
+FOR EACH ROW
+BEGIN
+    -- Il controllo vale solo se l'iscritto esiste ancora: quando è l'iscritto
+    -- a essere eliminato (cascade), abbonamenti e prenotazioni vanno via insieme.
+    IF EXISTS (SELECT 1 FROM iscritto WHERE id_iscritto = OLD.id_iscritto)
+       AND EXISTS (SELECT 1
+                     FROM prenotazione p
+                     JOIN lezione l ON l.id_lezione = p.id_lezione
+                    WHERE p.id_iscritto = OLD.id_iscritto
+                      AND p.stato = 'attiva'
+                      AND p.data_lezione BETWEEN OLD.data_inizio AND OLD.data_fine
+                      AND TIMESTAMP(p.data_lezione, l.ora_inizio) > NOW()) THEN
+        SIGNAL SQLSTATE '45000'
+            SET MESSAGE_TEXT = 'Impossibile eliminare l''abbonamento: l''iscritto ha prenotazioni attive future coperte da questo abbonamento. Elimina prima le prenotazioni';
     END IF;
 END$$
 
@@ -263,5 +286,22 @@ BEGIN
         END IF;
     END IF;
 END$$
+
+-- ---------- LEZIONE: non si elimina se ha prenotazioni attive future ----------
+-- Le prenotazioni passate o annullate vengono eliminate in cascata (FK).
+CREATE TRIGGER trg_lezione_bd
+BEFORE DELETE ON lezione
+FOR EACH ROW
+BEGIN
+    IF EXISTS (SELECT 1
+                 FROM prenotazione
+                WHERE id_lezione = OLD.id_lezione
+                  AND stato = 'attiva'
+                  AND TIMESTAMP(data_lezione, OLD.ora_inizio) > NOW()) THEN
+        SIGNAL SQLSTATE '45000'
+            SET MESSAGE_TEXT = 'Impossibile eliminare la lezione: ci sono prenotazioni attive per lezioni future. Elimina prima le prenotazioni';
+    END IF;
+END$$
+
 
 DELIMITER ;
