@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "DJHB/OVrpgDY3oy/pECUM+18o3FsUDJmDut3y0AfGTo=",
+  "Hash": "Kpyj2oZ/C1U5sWw84pIWw+a70aiJo8Scoz9JcZWviJA=",
   "Source": "palestra",
   "BasePath": "_content/palestra",
   "Mode": "Default",
@@ -10,17 +10,17 @@
     {
       "Name": "palestra\\wwwroot",
       "Source": "palestra",
-      "ContentRoot": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\BUIZZA.22195\\Downloads\\palestra-develop_5 (3)\\palestra-develop\\palestra\\wwwroot\\",
       "BasePath": "_content/palestra",
       "Pattern": "**"
     }
   ],
   "Assets": [
     {
-      "Identity": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\obj\\Debug\\net8.0\\scopedcss\\bundle\\palestra.styles.css",
+      "Identity": "C:\\Users\\BUIZZA.22195\\Downloads\\palestra-develop_5 (3)\\palestra-develop\\palestra\\obj\\Debug\\net8.0\\scopedcss\\bundle\\palestra.styles.css",
       "SourceId": "palestra",
       "SourceType": "Computed",
-      "ContentRoot": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
+      "ContentRoot": "C:\\Users\\BUIZZA.22195\\Downloads\\palestra-develop_5 (3)\\palestra-develop\\palestra\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
       "BasePath": "_content/palestra",
       "RelativePath": "palestra.styles.css",
       "AssetKind": "All",
@@ -33,13 +33,13 @@
       "AssetTraitValue": "ApplicationBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\obj\\Debug\\net8.0\\scopedcss\\bundle\\palestra.styles.css"
+      "OriginalItemSpec": "C:\\Users\\BUIZZA.22195\\Downloads\\palestra-develop_5 (3)\\palestra-develop\\palestra\\obj\\Debug\\net8.0\\scopedcss\\bundle\\palestra.styles.css"
     },
     {
-      "Identity": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\palestra.bundle.scp.css",
+      "Identity": "C:\\Users\\BUIZZA.22195\\Downloads\\palestra-develop_5 (3)\\palestra-develop\\palestra\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\palestra.bundle.scp.css",
       "SourceId": "palestra",
       "SourceType": "Computed",
-      "ContentRoot": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
+      "ContentRoot": "C:\\Users\\BUIZZA.22195\\Downloads\\palestra-develop_5 (3)\\palestra-develop\\palestra\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
       "BasePath": "_content/palestra",
       "RelativePath": "palestra.bundle.scp.css",
       "AssetKind": "All",
@@ -52,13 +52,13 @@
       "AssetTraitValue": "ProjectBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\palestra.bundle.scp.css"
+      "OriginalItemSpec": "C:\\Users\\BUIZZA.22195\\Downloads\\palestra-develop_5 (3)\\palestra-develop\\palestra\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\palestra.bundle.scp.css"
     },
     {
-      "Identity": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\wwwroot\\css\\site.css",
+      "Identity": "C:\\Users\\BUIZZA.22195\\Downloads\\palestra-develop_5 (3)\\palestra-develop\\palestra\\wwwroot\\css\\site.css",
       "SourceId": "palestra",
       "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\wwwroot\\",
+      "ContentRoot": "C:\\Users\\BUIZZA.22195\\Downloads\\palestra-develop_5 (3)\\palestra-develop\\palestra\\wwwroot\\",
       "BasePath": "_content/palestra",
       "RelativePath": "css/site.css",
       "AssetKind": "All",

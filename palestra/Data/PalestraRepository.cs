@@ -263,8 +263,10 @@ public class PalestraRepository
     }
 
     // ------------------------------------------------------------------
-    // Prenotazione: tutta la logica (abbonamento valido, posti, duplicati,
-    // data/giorno coerenti) è nella stored procedure sp_prenota.
+    // Prenotazione: INSERT semplice. I controlli (abbonamento valido, posti,
+    // giorno e orario coerenti) li fa il trigger trg_prenotazione_bi; il suo
+    // messaggio d'errore viene mostrato all'utente. In DB/procedure.sql c'è
+    // anche la stored procedure sp_prenota, che restituisce esito e messaggio.
     // ------------------------------------------------------------------
     public async Task<int> PrenotaAsync(int idIscritto, int idLezione, DateTime dataLezione)
     {

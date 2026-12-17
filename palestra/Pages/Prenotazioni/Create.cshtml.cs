@@ -35,10 +35,10 @@ public class CreateModel : PalestraPageModel
         if (!ModelState.IsValid) return Page();
 
         // I controlli (abbonamento, posti, giorno, orario) li fa il trigger del database:
-        // se la prenotazione non Ë valida, il suo messaggio arriva qui come MySqlException 1644.
+        // se la prenotazione non √® valida, il suo messaggio arriva qui come MySqlException 1644.
         if (!await TryAsync(() => _repo.PrenotaAsync(
                 Input.IdIscritto!.Value, Input.IdLezione!.Value, Input.DataLezione!.Value),
-                ("id_iscritto", "L'iscritto ha gi‡ una prenotazione attiva per questa lezione.")))
+                ("id_iscritto", "L'iscritto ha gi√† una prenotazione attiva per questa lezione.")))
             return Page();
 
         TempData["Ok"] = "Prenotazione confermata.";

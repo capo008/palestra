@@ -4,104 +4,109 @@
     ViewData["Title"] = "Home";
 }
 
-<section class="hero">
-    <div>
-        <div class="hero-kicker">PANNELLO DI CONTROLLO</div>
-        <h1>Gestione palestra</h1>
-        <p>Organizza le attività quotidiane, registra i tuoi dati e tieni sotto controllo ogni area della palestra.</p>
+<section class="home-head">
+    <h1>Gestione palestra</h1>
+    <p>Prenotazioni, presenze, corsi e statistiche in un unico posto.</p>
+</section>
+
+<section class="home-section">
+    <h2 class="home-title">Reception</h2>
+    <div class="home-grid">
+        <a class="home-link" asp-page="/Prenotazioni/Create">
+            <span class="home-icon"><partial name="_Icon" model="@("calendar-plus")" /></span>
+            <span class="home-link-body">
+                <span class="home-link-title">Nuova prenotazione</span>
+                <span class="home-link-text">Prenota una lezione</span>
+            </span>
+        </a>
+        <a class="home-link" asp-page="/CheckIn/Index">
+            <span class="home-icon"><partial name="_Icon" model="@("clipboard-check")" /></span>
+            <span class="home-link-body">
+                <span class="home-link-title">Check-in lezioni</span>
+                <span class="home-link-text">Segna presenti e assenti</span>
+            </span>
+        </a>
+        <a class="home-link" asp-page="/Iscritti/Create">
+            <span class="home-icon"><partial name="_Icon" model="@("user-plus")" /></span>
+            <span class="home-link-body">
+                <span class="home-link-title">Nuovo iscritto</span>
+                <span class="home-link-text">Registra un nuovo socio</span>
+            </span>
+        </a>
+        <a class="home-link" asp-page="/Abbonamenti/Create">
+            <span class="home-icon"><partial name="_Icon" model="@("credit-card")" /></span>
+            <span class="home-link-body">
+                <span class="home-link-title">Nuovo abbonamento</span>
+                <span class="home-link-text">Registra un abbonamento</span>
+            </span>
+        </a>
     </div>
 </section>
 
-<div class="section-title">Attività rapide · Reception</div>
-<div class="row g-3">
-    <div class="col-md-6 col-lg-4">
-        <a class="tile" asp-page="/Prenotazioni/Create">
-            <span class="tile-icon">📅</span>
-            <span><span class="tile-title d-block">Nuova prenotazione</span><span class="tile-text">Prenota un posto in una lezione</span></span>
-            <span class="tile-arrow" aria-hidden="true">→</span>
+<section class="home-section">
+    <h2 class="home-title">Programmazione</h2>
+    <div class="home-grid">
+        <a class="home-link" asp-page="/Corsi/Index">
+            <span class="home-icon"><partial name="_Icon" model="@("book-open")" /></span>
+            <span class="home-link-body">
+                <span class="home-link-title">Corsi</span>
+                <span class="home-link-text">Yoga, pilates, spinning</span>
+            </span>
+        </a>
+        <a class="home-link" asp-page="/Lezioni/Index">
+            <span class="home-icon"><partial name="_Icon" model="@("clock")" /></span>
+            <span class="home-link-body">
+                <span class="home-link-title">Lezioni</span>
+                <span class="home-link-text">Giorno, ora, sala, istruttore</span>
+            </span>
+        </a>
+        <a class="home-link" asp-page="/Sale/Index">
+            <span class="home-icon"><partial name="_Icon" model="@("layout-grid")" /></span>
+            <span class="home-link-body">
+                <span class="home-link-title">Sale</span>
+                <span class="home-link-text">Spazi e posti disponibili</span>
+            </span>
+        </a>
+        <a class="home-link" asp-page="/Istruttori/Index">
+            <span class="home-icon"><partial name="_Icon" model="@("users")" /></span>
+            <span class="home-link-body">
+                <span class="home-link-title">Istruttori</span>
+                <span class="home-link-text">Staff della palestra</span>
+            </span>
         </a>
     </div>
-    <div class="col-md-6 col-lg-4">
-        <a class="tile" asp-page="/Iscritti/Create">
-            <span class="tile-icon">🧑</span>
-            <span><span class="tile-title d-block">Nuovo iscritto</span><span class="tile-text">Registra un nuovo socio</span></span>
-            <span class="tile-arrow" aria-hidden="true">→</span>
-        </a>
-    </div>
-    <div class="col-md-6 col-lg-4">
-        <a class="tile" asp-page="/Abbonamenti/Create">
-            <span class="tile-icon">🎟️</span>
-            <span><span class="tile-title d-block">Nuovo abbonamento</span><span class="tile-text">Mensile, trimestrale o annuale</span></span>
-            <span class="tile-arrow" aria-hidden="true">→</span>
-        </a>
-    </div>
-</div>
+</section>
 
-<div class="section-title">Gestione struttura · Programmazione</div>
-<div class="row g-3">
-    <div class="col-md-6 col-lg-3">
-        <a class="tile" asp-page="/Corsi/Create">
-            <span class="tile-icon">🧘</span>
-            <span><span class="tile-title d-block">Corsi</span><span class="tile-text">Yoga, pilates, spinning…</span></span>
+<section class="home-section">
+    <h2 class="home-title">Consultazione</h2>
+    <div class="home-grid">
+        <a class="home-link" asp-page="/Prenotazioni/Index">
+            <span class="home-icon"><partial name="_Icon" model="@("list")" /></span>
+            <span class="home-link-body">
+                <span class="home-link-title">Prenotazioni</span>
+                <span class="home-link-text">Elenco e disdette</span>
+            </span>
+        </a>
+        <a class="home-link" asp-page="/Iscritti/Index">
+            <span class="home-icon"><partial name="_Icon" model="@("user")" /></span>
+            <span class="home-link-body">
+                <span class="home-link-title">Iscritti</span>
+                <span class="home-link-text">Anagrafica dei soci</span>
+            </span>
+        </a>
+        <a class="home-link" asp-page="/Abbonamenti/Index">
+            <span class="home-icon"><partial name="_Icon" model="@("calendar")" /></span>
+            <span class="home-link-body">
+                <span class="home-link-title">Abbonamenti</span>
+                <span class="home-link-text">Periodi e scadenze</span>
+            </span>
+        </a>
+        <a class="home-link" asp-page="/Report/Index">
+            <span class="home-icon"><partial name="_Icon" model="@("bar-chart")" /></span>
+            <span class="home-link-body">
+                <span class="home-link-title">Report e statistiche</span>
+                <span class="home-link-text">Corsi richiesti e disdette</span>
+            </span>
         </a>
     </div>
-    <div class="col-md-6 col-lg-3">
-        <a class="tile" asp-page="/Lezioni/Create">
-            <span class="tile-icon">🕒</span>
-            <span><span class="tile-title d-block">Lezioni</span><span class="tile-text">Giorno, ora, sala, istruttore</span></span>
-        </a>
-    </div>
-    <div class="col-md-6 col-lg-3">
-        <a class="tile" asp-page="/Sale/Create">
-            <span class="tile-icon">🏋️</span>
-            <span><span class="tile-title d-block">Sale</span><span class="tile-text">Spazi e posti disponibili</span></span>
-        </a>
-    </div>
-    <div class="col-md-6 col-lg-3">
-        <a class="tile" asp-page="/Istruttori/Create">
-            <span class="tile-icon">💪</span>
-            <span><span class="tile-title d-block">Istruttori</span><span class="tile-text">Staff della palestra</span></span>
-        </a>
-    </div>
-</div>
-
-<div class="section-title">Reception e statistiche</div>
-<div class="row g-3">
-    <div class="col-md-6 col-lg-4">
-        <a class="tile" asp-page="/CheckIn/Index">
-            <span class="tile-icon">✅</span>
-            <span><span class="tile-title d-block">Check-in lezioni</span><span class="tile-text">Segna le presenze</span></span>
-        </a>
-    </div>
-    <div class="col-md-6 col-lg-4">
-        <a class="tile" asp-page="/Report/Index">
-            <span class="tile-icon">📊</span>
-            <span><span class="tile-title d-block">Report e statistiche</span><span class="tile-text">Corsi richiesti e disdette</span></span>
-        </a>
-    </div>
-</div>
-
-<div class="section-title">Prossimamente · In sviluppo</div>
-<div class="row g-3">
-    <div class="col-md-6 col-lg-4">
-        <a class="tile tile-dev" asp-page="/InSviluppo" asp-route-slug="schede">
-            <span class="tile-icon">📋</span>
-            <span><span class="tile-title d-block">Schede allenamento</span><span class="tile-text">Programmi per i soci</span></span>
-            <span class="dev-tag">In sviluppo</span>
-        </a>
-    </div>
-    <div class="col-md-6 col-lg-4">
-        <a class="tile tile-dev" asp-page="/InSviluppo" asp-route-slug="comunicazioni">
-            <span class="tile-icon">📣</span>
-            <span><span class="tile-title d-block">Comunicazioni</span><span class="tile-text">Avvisi ai soci</span></span>
-            <span class="dev-tag">In sviluppo</span>
-        </a>
-    </div>
-    <div class="col-md-6 col-lg-4">
-        <a class="tile tile-dev" asp-page="/InSviluppo" asp-route-slug="impostazioni">
-            <span class="tile-icon">⚙️</span>
-            <span><span class="tile-title d-block">Impostazioni</span><span class="tile-text">Configurazione app</span></span>
-            <span class="dev-tag">In sviluppo</span>
-        </a>
-    </div>
-</div>
+</section>
