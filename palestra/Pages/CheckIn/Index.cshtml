@@ -1,0 +1,39 @@
+@page
+@model palestra.Pages.CheckIn.IndexModel
+@{
+    ViewData["Title"] = "Check-in lezioni";
+}
+
+<div class="list-header"><div><div class="eyebrow">Reception</div><h1>Check-in lezioni</h1><p class="page-subtitle">Segna presenti e assenti.</p></div></div>
+<form method="get" class="d-flex gap-2 mb-3">
+    <input type="date" name="Data" class="form-control w-auto" value="@Model.Giorno.ToString("yyyy-MM-dd")" />
+    <button type="submit" class="btn btn-primary">Mostra</button>
+</form>
+<div class="table-card">
+@if (Model.Righe.Count == 0) { <div class="empty-state">Nessuna prenotazione attiva in questa data.</div> }
+else {
+    <div class="table-responsive"><table class="data-table">
+        <thead><tr><th>Ora</th><th>Corso</th><th>Sala</th><th>Iscritto</th><th>Presenza</th><th></th></tr></thead>
+        <tbody>
+        @foreach (var r in Model.Righe)
+        {
+            <tr>
+                <td>@r.OraInizio.ToString(@"hh\:mm")</td><td>@r.Corso</td><td>@r.Sala</td>
+                <td class="primary-cell">@r.Iscritto</td>
+                <td>@(r.Presente switch { true => "Presente", false => "Assente", null => "—" })</td>
+                <td class="actions-cell">
+                    @if (Model.Giorno <= DateTime.Today)
+                    {
+                        <form method="post" asp-route-data="@Model.Giorno.ToString("yyyy-MM-dd")" class="d-flex gap-2">
+                            <input type="hidden" name="id" value="@r.Id" />
+                            <button type="submit" name="presente" value="true" class="btn btn-sm btn-primary">Presente</button>
+                            <button type="submit" name="presente" value="false" class="btn btn-sm btn-outline-secondary">Assente</button>
+                        </form>
+                    }
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table></div>
+}
+</div>

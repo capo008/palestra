@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "jx2Ikaf0AgM=",
+  "dgSpecHash": "tlSSTxdzSno=",
   "success": true,
-  "projectFilePath": "C:\\Users\\capoferri.22061\\Documents\\GitHub\\palestra\\palestra\\palestra.csproj",
+  "projectFilePath": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\palestra.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\capoferri.22061\\.nuget\\packages\\dapper\\2.1.35\\dapper.2.1.35.nupkg.sha512",
     "C:\\Users\\capoferri.22061\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",

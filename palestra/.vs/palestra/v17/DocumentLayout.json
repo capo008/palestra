@@ -1,12 +1,37 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\capoferri.22061\\Documents\\GitHub\\palestra\\palestra\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{685290D0-A8E7-4D34-A909-65B4D05921F7}|palestra.csproj|c:\\users\\capoferri.22061\\desktop\\palestra\\palestra\\palestra.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{685290D0-A8E7-4D34-A909-65B4D05921F7}|palestra.csproj|solutionrelative:palestra.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "palestra",
+              "DocumentMoniker": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\palestra.csproj",
+              "RelativeDocumentMoniker": "palestra.csproj",
+              "ToolTip": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\palestra.csproj",
+              "RelativeToolTip": "palestra.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-17T11:17:21.085Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

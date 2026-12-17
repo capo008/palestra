@@ -371,11 +371,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\capoferri.22061\\Documents\\GitHub\\palestra\\palestra\\palestra.csproj",
+      "projectUniqueName": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\palestra.csproj",
       "projectName": "palestra",
-      "projectPath": "C:\\Users\\capoferri.22061\\Documents\\GitHub\\palestra\\palestra\\palestra.csproj",
+      "projectPath": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\palestra.csproj",
       "packagesPath": "C:\\Users\\capoferri.22061\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\capoferri.22061\\Documents\\GitHub\\palestra\\palestra\\obj\\",
+      "outputPath": "C:\\Users\\capoferri.22061\\Desktop\\palestra\\palestra\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -95,6 +95,65 @@ public class PalestraRepository
         JOIN corso c ON c.id_corso = l.id_corso
         ORDER BY p.data_lezione DESC, p.id_prenotazione DESC");
 
+    // ------------------------------------------------------------------
+    // Check-in, disdette e statistiche (i controlli su date e stato
+    // sono nel trigger trg_prenotazione_bu)
+    // ------------------------------------------------------------------
+    public async Task<List<CheckInItem>> GetCheckInAsync(DateTime data)
+    {
+        await using var c = await _db.OpenAsync();
+        return (await c.QueryAsync<CheckInItem>(@"
+            SELECT p.id_prenotazione AS Id,
+                   CONCAT(i.cognome, ' ', i.nome) AS Iscritto,
+                   co.nome AS Corso, s.nome AS Sala,
+                   l.ora_inizio AS OraInizio, p.presente AS Presente
+            FROM prenotazione p
+            JOIN iscritto i ON i.id_iscritto = p.id_iscritto
+            JOIN lezione l  ON l.id_lezione = p.id_lezione
+            JOIN corso co   ON co.id_corso = l.id_corso
+            JOIN sala s     ON s.id_sala = l.id_sala
+            WHERE p.data_lezione = @data AND p.stato = 'attiva'
+            ORDER BY l.ora_inizio, co.nome, i.cognome, i.nome",
+            new { data = data.Date })).ToList();
+    }
+
+    public Task SegnaPresenzaAsync(int id, bool presente) => AggiornaPrenotazioneAsync(
+        "UPDATE prenotazione SET presente = @presente WHERE id_prenotazione = @id AND stato = 'attiva'",
+        new { id, presente });
+
+    public Task DisdiciAsync(int id) => AggiornaPrenotazioneAsync(
+        "UPDATE prenotazione SET stato = 'annullata', data_disdetta = NOW() WHERE id_prenotazione = @id AND stato = 'attiva'",
+        new { id });
+
+    private async Task AggiornaPrenotazioneAsync(string sql, object parametri)
+    {
+        await using var c = await _db.OpenAsync();
+        if (await c.ExecuteAsync(sql, parametri) == 0)
+            throw new RegolaDiBusinessException("La prenotazione non esiste più o è stata annullata.");
+    }
+
+    public Task<List<CorsoStatistica>> GetStatisticheCorsiAsync() => QueryListAsync<CorsoStatistica>(@"
+        SELECT c.nome AS Corso,
+               CAST(COALESCE(SUM(p.stato = 'attiva'), 0) AS SIGNED) AS Prenotazioni,
+               CAST(COALESCE(SUM(p.presente = 1), 0) AS SIGNED) AS Presenze,
+               CAST(COALESCE(SUM(p.stato = 'annullata'), 0) AS SIGNED) AS Disdette
+        FROM corso c
+        LEFT JOIN lezione l      ON l.id_corso = c.id_corso
+        LEFT JOIN prenotazione p ON p.id_lezione = l.id_lezione
+        GROUP BY c.id_corso, c.nome
+        ORDER BY Prenotazioni DESC, c.nome");
+
+    public Task<List<DisdettaItem>> GetDisdetteAsync() => QueryListAsync<DisdettaItem>(@"
+        SELECT CONCAT(i.nome, ' ', i.cognome) AS Iscritto, c.nome AS Corso,
+               p.data_lezione AS DataLezione, l.ora_inizio AS OraInizio,
+               p.data_disdetta AS DataDisdetta
+        FROM prenotazione p
+        JOIN iscritto i ON i.id_iscritto = p.id_iscritto
+        JOIN lezione l  ON l.id_lezione = p.id_lezione
+        JOIN corso c    ON c.id_corso = l.id_corso
+        WHERE p.stato = 'annullata'
+        ORDER BY p.data_disdetta DESC");
+
     private async Task<List<T>> QueryListAsync<T>(string sql)
     {
         await using var c = await _db.OpenAsync();

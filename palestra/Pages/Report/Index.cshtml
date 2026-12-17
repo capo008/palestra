@@ -1,0 +1,33 @@
+@page
+@model palestra.Pages.Report.IndexModel
+@{
+    ViewData["Title"] = "Report e statistiche";
+}
+
+<div class="list-header"><div><div class="eyebrow">Statistiche</div><h1>Report</h1><p class="page-subtitle">Corsi più richiesti e disdette.</p></div></div>
+
+<div class="section-title">Corsi più richiesti</div>
+<div class="table-card">
+@if (Model.Corsi.Count == 0) { <div class="empty-state">Non ci sono corsi.</div> }
+else {
+    <div class="table-responsive"><table class="data-table">
+        <thead><tr><th>Corso</th><th>Prenotazioni attive</th><th>Presenze</th><th>Disdette</th></tr></thead>
+        <tbody>
+        @foreach (var c in Model.Corsi) { <tr><td class="primary-cell">@c.Corso</td><td>@c.Prenotazioni</td><td>@c.Presenze</td><td>@c.Disdette</td></tr> }
+        </tbody>
+    </table></div>
+}
+</div>
+
+<div class="section-title">Storico disdette</div>
+<div class="table-card">
+@if (Model.Disdette.Count == 0) { <div class="empty-state">Nessuna disdetta registrata.</div> }
+else {
+    <div class="table-responsive"><table class="data-table">
+        <thead><tr><th>Iscritto</th><th>Lezione</th><th>Disdetta il</th></tr></thead>
+        <tbody>
+        @foreach (var d in Model.Disdette) { <tr><td class="primary-cell">@d.Iscritto</td><td>@d.Corso, @d.DataLezione.ToString("dd/MM/yyyy") @d.OraInizio.ToString(@"hh\:mm")</td><td>@d.DataDisdetta.ToString("dd/MM/yyyy HH:mm")</td></tr> }
+        </tbody>
+    </table></div>
+}
+</div>
